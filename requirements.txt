@@ -11,12 +11,29 @@ seaborn
 statsmodels
 scikit-learn
 
-# HTTP requests and API access
-requests
+# Hyperparameter optimisation and experiment tracking
+optuna
+mlflow
+
+# Pipeline: row-level validation with quarantine
+apache-beam
+
+# Parquet files and reading gs:// paths directly with pandas
+pyarrow
+gcsfs
 
 # Google Cloud integrations
 google-cloud-storage
 google-cloud-bigquery
+db-dtypes            # lets BigQuery results load into pandas
 
-# Standard-library modules such as os, re, json, hashlib, datetime and shutil
-# are included with Python and do not need to be installed.
+# Compute evidence (CPU count, memory) in the modelling notebook
+psutil
+
+# Pipeline tests
+pytest
+
+# Standard-library modules such as os, re, json, hashlib, datetime, shutil,
+# urllib and subprocess are included with Python and do not need to be installed.
+# joblib and fsspec are installed automatically as dependencies of
+# scikit-learn and gcsfs.
