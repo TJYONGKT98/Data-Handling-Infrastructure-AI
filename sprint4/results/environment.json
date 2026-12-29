@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-29T14:53:03+00:00",
+  "python": "3.13.18",
+  "cpu_cores": 2,
+  "ram_gb": 13.6,
+  "colab": true,
+  "data_vintage": "2026-11-22",
+  "raw_sha256_prefix": "fbe9371f12216705",
+  "test_fingerprint": "8b303d4ea15c3e1f",
+  "cold_start_s": [
+    1.16,
+    1.23,
+    0.85
+  ],
+  "baseline": {
+    "client_p50_ms": 3.45,
+    "client_p95_ms": 4.6,
+    "server_p50_ms": 1.38,
+    "rps_one_client": 274.97
+  },
+  "rollback_s": 2.55,
+  "test_seconds": 15,
+  "slo_p95_ms": 50,
+  "target_peak_rps": 200,
+  "headroom": 0.3,
+  "min_new_quarters": 6,
+  "gate_tolerance": 0.02,
+  "versions": {
+    "fastapi": "0.168.1",
+    "uvicorn": "0.58.0",
+    "mlflow": "3.19.0",
+    "locust": "2.49.0",
+    "scikit-learn": "1.6.1"
+  },
+  "note": "Load generator (Locust) ran on the same machine as the server."
+}

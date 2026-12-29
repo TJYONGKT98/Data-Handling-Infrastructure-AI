@@ -1,0 +1,3 @@
+model,train_rows,test_rel_mae,test_rel_mae_PDH,test_rel_mae_BTL,test_mae_accounts,persistence_mae_accounts,oot2025_rel_mae,oot2025_mae_accounts
+"v1.0.0 (base, to 2020Q4)",66,0.0879,0.0683,0.1076,29.7086,390.4375,0.1471,42.1025
+v1.1.0 (base + 2021 + 2022),82,0.0999,0.0736,0.1262,32.8093,390.4375,0.1119,39.5026

@@ -1,0 +1,8 @@
+case,status,response
+valid,200,predicted 13243.5
+unknown loan_format 'COMMERCIAL',422,Input should be 'PDH' or 'BTL'
+history with 4 values,422,"List should have at least 5 items after validation, not 4"
+zero accounts in history,422,arrears counts must be positive
+over180_share = 1.4,422,Input should be less than or equal to 1
+bad quarter '2024-09',422,String should match pattern '^\d{4}Q[1-4]$'
+unexpected field 'target_next_q',422,Extra inputs are not permitted

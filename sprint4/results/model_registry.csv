@@ -1,0 +1,3 @@
+version,model_version,aliases,data_versions,train_rows,test_rel_mae,oot2025_rel_mae,gate,test_fingerprint,run_id
+1,1.0.0,previous,base,66,0.0879,0.1471,-,8b303d4ea15c3e1f,cf239404
+2,1.1.0,"challenger, champion","base,release_2021,release_2022",82,0.0999,0.1119,passed,8b303d4ea15c3e1f,eafedd61

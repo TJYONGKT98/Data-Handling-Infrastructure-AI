@@ -1,0 +1,7 @@
+feature,train_mean,new_mean,shift_in_sd,share_outside_train_range,notable
+growth_t,-0.0412,-0.0414,-0.0349,0.0,False
+growth_t1,-0.0411,-0.0412,-0.0179,0.0,False
+growth_t2,-0.0412,-0.0413,-0.0162,0.0,False
+growth_t3,-0.0409,-0.0429,-0.3229,0.125,False
+b91_180_growth,-0.0412,-0.0414,-0.0335,0.0,False
+over180_share,0.43,0.43,0.6151,0.125,False

@@ -1,0 +1,25 @@
+check,passed,detail,release
+schema: required columns present,True,ok,release_2021
+rows: missing value,True,0 rows,release_2021
+rows: unknown loan_format,True,0 rows,release_2021
+rows: non-positive count,True,0 rows,release_2021
+"rows: over180_share outside [0, 1]",True,0 rows,release_2021
+rows: duplicate quarter/format,True,0 rows,release_2021
+rows: quarter already in training,True,0 rows,release_2021
+rows: not after current training data,True,0 rows,release_2021
+rows: inside or after the test window,True,0 rows,release_2021
+rows: lag chain does not reconcile,True,0 rows,release_2021
+rows: label does not reconcile,True,0 rows,release_2021
+no missing quarters after adding the release,True,ok,release_2021
+schema: required columns present,True,ok,release_2022
+rows: missing value,True,0 rows,release_2022
+rows: unknown loan_format,True,0 rows,release_2022
+rows: non-positive count,True,0 rows,release_2022
+"rows: over180_share outside [0, 1]",True,0 rows,release_2022
+rows: duplicate quarter/format,True,0 rows,release_2022
+rows: quarter already in training,True,0 rows,release_2022
+rows: not after current training data,True,0 rows,release_2022
+rows: inside or after the test window,True,0 rows,release_2022
+rows: lag chain does not reconcile,True,0 rows,release_2022
+rows: label does not reconcile,True,0 rows,release_2022
+no missing quarters after adding the release,True,ok,release_2022

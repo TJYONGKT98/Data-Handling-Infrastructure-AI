@@ -1,0 +1,5 @@
+time,action,champion,note
+2026-12-29T14:52:29+00:00,initial deploy,1,v1.0.0 trained on base (to 2020Q4)
+2026-12-29T14:52:39+00:00,promote,2,gate passed; decision by Thomas Yong
+2026-12-29T14:52:41+00:00,rollback,1,drill: from version 2 back to 1
+2026-12-29T14:52:44+00:00,restore,2,drill over: decided champion restored

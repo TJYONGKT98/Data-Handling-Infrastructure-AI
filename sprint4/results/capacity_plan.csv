@@ -1,0 +1,3 @@
+configuration,capacity_at_SLO_rps,at_users,usable_rps,instances_for_target
+1 worker per instance,352,8,246,1
+2 workers per instance,322,8,225,1

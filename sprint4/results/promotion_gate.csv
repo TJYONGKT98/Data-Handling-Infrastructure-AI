@@ -1,0 +1,7 @@
+check,passed,detail
+release validation passed,True,"8 rows accepted, 0 quarantined"
+model audit passes,True,"feature order, finite values, scales > 0"
+loads in the service; parity with notebook,True,max diff 4.8e-07 (API rounds to 6 dp)
+beats persistence in expanding-window CV,True,CV rel MAE 0.121 +/- 0.019
+walk-forward on new quarters <= champion + 0.02,True,0.147 vs champion 0.149
+p95 latency <= 1.5 x champion (+2 ms timer slack),True,9.3 ms vs 8.4 ms

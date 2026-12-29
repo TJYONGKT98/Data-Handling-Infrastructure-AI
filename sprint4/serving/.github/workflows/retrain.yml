@@ -1,0 +1,17 @@
+# Continuous training (design; not run in this notebook)
+name: continuous-training
+on:
+  schedule: [{cron: "0 6 * * 1"}]          # Mondays 06:00 UTC: is there a new Central Bank release?
+  workflow_dispatch: {}
+jobs:
+  retrain:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -r requirements-pipeline.txt
+      - run: python pipeline/run.py --stage acquire        # new hash -> new data vintage, else stop
+      - run: python pipeline/run.py --stage validate,transform,publish
+      - run: python ct/step.py --release latest            # validate, trigger, retrain, register challenger, gate
+      # promotion stays a human decision: a reviewer moves the 'champion' alias after reading the gate report

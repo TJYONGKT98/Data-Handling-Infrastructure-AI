@@ -1,0 +1,22 @@
+{
+  "v1_test_rel_mae": 0.0879,
+  "v1_ci95": [
+    0.0588,
+    0.1189
+  ],
+  "v2_test_rel_mae": 0.0999,
+  "v2_ci95": [
+    0.0779,
+    0.1237
+  ],
+  "difference_v2_minus_v1": 0.011999999999999997,
+  "difference_ci95": [
+    -0.0112,
+    0.0315
+  ],
+  "share_of_resamples_v2_better": 0.1528,
+  "wilcoxon_statistic": 56.0,
+  "wilcoxon_p": 0.5618896484375,
+  "forecasts_v2_better": 7,
+  "forecasts_v1_better": 9
+}

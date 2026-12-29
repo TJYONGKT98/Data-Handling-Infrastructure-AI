@@ -1,0 +1,22 @@
+{
+  "base": {
+    "rows": 66,
+    "fingerprint": "2e4e7364b40019ea",
+    "source": "Sprint 1 train split",
+    "target_quarters": "2011Q2..2020Q4"
+  },
+  "release_2021": {
+    "rows": 8,
+    "fingerprint": "cf803100bf4ea63c",
+    "source": "gcs dev split, release_2021",
+    "target_quarters": "2021Q1..2021Q4",
+    "added": "2026-12-29T14:52:29+00:00"
+  },
+  "release_2022": {
+    "rows": 8,
+    "fingerprint": "e91c21de6921c160",
+    "source": "gcs dev split, release_2022",
+    "target_quarters": "2022Q1..2022Q4",
+    "added": "2026-12-29T14:52:30+00:00"
+  }
+}

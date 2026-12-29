@@ -11,7 +11,7 @@ seaborn
 statsmodels
 scikit-learn
 
-# Hyperparameter optimisation and experiment tracking
+# Hyperparameter optimisation and experiment tracking (Sprint 3) and model registry (Sprint 4)
 optuna
 mlflow
 
@@ -27,13 +27,26 @@ google-cloud-storage
 google-cloud-bigquery
 db-dtypes            # lets BigQuery results load into pandas
 
-# Compute evidence (CPU count, memory) in the modelling notebook
+# Compute evidence (CPU count, memory) in the modelling and Sprint 4 notebooks
 psutil
 
-# Pipeline tests
+# Sprint 4: inference service (FastAPI app in sprint4/serving)
+fastapi
+uvicorn[standard]    # [standard] adds httptools/uvloop; needed for fast multi-worker serving
+pydantic
+
+# Sprint 4: calling the API, in-process tests and load testing
+requests
+httpx                # required by FastAPI's TestClient
+locust
+
+# Pipeline and API tests
 pytest
 
 # Standard-library modules such as os, re, json, hashlib, datetime, shutil,
-# urllib and subprocess are included with Python and do not need to be installed.
-# joblib and fsspec are installed automatically as dependencies of
-# scikit-learn and gcsfs.
+# urllib, threading, signal and subprocess are included with Python and do not
+# need to be installed. joblib and fsspec are installed automatically as
+# dependencies of scikit-learn and gcsfs.
+#
+# The serving container has its own, pinned and much smaller list:
+# sprint4/serving/requirements.txt (fastapi, uvicorn[standard], pydantic, numpy).

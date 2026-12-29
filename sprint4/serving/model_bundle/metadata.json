@@ -1,0 +1,55 @@
+{
+  "model_name": "mortgage-arrears-ridge",
+  "model_version": "1.1.0",
+  "created_at": "2026-12-29T14:52:30+00:00",
+  "model": {
+    "architecture": "ridge-pooled-growth-v1",
+    "family": "ridge",
+    "scope": "pooled",
+    "alpha": 0.0603,
+    "target": "next-quarter growth in accounts in arrears; level = current x (1 + growth)",
+    "feature_order": [
+      "growth_t",
+      "growth_t1",
+      "growth_t2",
+      "growth_t3",
+      "b91_180_growth",
+      "over180_share",
+      "is_btl"
+    ],
+    "features_version": "arrears-features-v1",
+    "early_warning_growth_threshold": 0.0
+  },
+  "training": {
+    "data_versions": [
+      "base",
+      "release_2021",
+      "release_2022"
+    ],
+    "train_rows": 82,
+    "target_quarters": "2011Q2..2022Q4",
+    "data_vintage": "2026-11-22",
+    "raw_sha256_prefix": "fbe9371f12216705",
+    "feature_version": "v1",
+    "mlflow_run_id": "eafedd6189d943a6ad08c1b362e77761"
+  },
+  "evaluation": {
+    "test_fingerprint": "8b303d4ea15c3e1f",
+    "test_rel_mae": 0.09989974692248232,
+    "test_rel_mae_BTL": 0.12622777298920196,
+    "test_rel_mae_PDH": 0.07357172085576269,
+    "test_mae_accounts": 32.80929380522173,
+    "test_mae_persistence": 390.4375,
+    "oot2025_rel_mae": 0.11187580823079883,
+    "oot2025_rel_mae_BTL": 0.06651243981022784,
+    "oot2025_rel_mae_PDH": 0.15723917665136983,
+    "oot2025_mae_accounts": 39.50264751641216,
+    "oot2025_mae_persistence": 284.0
+  },
+  "artifact": {
+    "model_file": "model.json",
+    "model_sha256": "da22f232eb01bb8efd9563ea40c845624d7730d1890e39a8e80f151223d51483"
+  },
+  "intended_use": "Aggregate trend monitoring of national mortgage arrears (PDH, BTL); one quarter ahead.",
+  "limitations": "Aggregate data, one macro cycle, never tested on a quarter in which arrears rose; not for decisions about individual borrowers."
+}
